@@ -1,5 +1,5 @@
 {% set name = "sentry-sdk" %}
-{% set version = "3.0.2" %}
+{% set version = "3.1.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 373f0a15aec8faccfac73bc5e2936224b3ed0802d4316065d418ff3898b9a2da
+  sha256: f1c58b825e0399a75b79b624011ad68df74569c4da6b7095d938d5b04639668b
 
 build:
   noarch: python
